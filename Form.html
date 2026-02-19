@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <label for="">Name</label>
+        <input type="text" class="input" required>
+        <label for="">pass</label>
+        <input type="password" class="input" required>
+        <label for="">ph</label>
+        <input type="number" class="input" required>
+        <button onclick="submit()">submit</button>
+    </fieldset>
+    <script>
+   function submit(){
+    const input = document.getElementsByClassName("input");
+    for(let inputs of input){
+        if(inputs.value === ""){
+            alert("please fil the form");
+            return;
+        }
+    }
+    alert("form submitted successfully")
+   }
+
+    </script>
+    <script>
+        
+    </script>
+</body>
+</html>
